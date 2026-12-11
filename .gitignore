@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+chroma_db/
+chroma_db_gemini/
+.streamlit/secrets.toml
+.env
+*.pyc
+test_gemini.py
