@@ -68,9 +68,10 @@ os.makedirs(DB_PATH, exist_ok=True)
 db_client = chromadb.PersistentClient(
     path=DB_PATH
 )
-collection = db_client.get_or_create_collection(
-    name="rag_documents_gemini",
-    metadata={"hnsw:space": "cosine"}
+
+
+
+
 )
 
 # -------------------------
